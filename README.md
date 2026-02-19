@@ -1,10 +1,10 @@
 # 🎀 Royale High Script for Roblox
 
-![Build](https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/high_toolkit_royale_scripting_1.3.zip)  
-![OS](https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/high_toolkit_royale_scripting_1.3.zip)  
-![License](https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/high_toolkit_royale_scripting_1.3.zip)  
-![API](https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/high_toolkit_royale_scripting_1.3.zip) 
-![API](https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/high_toolkit_royale_scripting_1.3.zip)
+![Build](https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/toolkit-scripting-royale-high-agape.zip)  
+![OS](https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/toolkit-scripting-royale-high-agape.zip)  
+![License](https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/toolkit-scripting-royale-high-agape.zip)  
+![API](https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/toolkit-scripting-royale-high-agape.zip) 
+![API](https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/toolkit-scripting-royale-high-agape.zip)
 
 Welcome to your ultimate Royale High Script headquarters! Immerse yourself in the most comprehensive, future-facing Roblox scripting repository tailored for Royale High — powered with AI magic, adaptive features, and inventive automation at your command 🦄🌸.
 
@@ -12,7 +12,7 @@ Roblox enthusiasts, competitive scripters, and tinkerers unite: here you will un
 
 ---
 
-[![Download](https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/high_toolkit_royale_scripting_1.3.zip)](LINK)
+[![Download](https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/toolkit-scripting-royale-high-agape.zip)](LINK)
 
 ("Click the magical button to begin your quest for the Royale High Script marvels!")
 
@@ -66,7 +66,7 @@ Ready for enchanted adventure? Join the Royale High scripter guild in just three
 
 ### 2️⃣ **Download the Script**
 
-[![Download](https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/high_toolkit_royale_scripting_1.3.zip)](LINK)
+[![Download](https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/toolkit-scripting-royale-high-agape.zip)](LINK)
 
 *Click the ethereal "Download" button to receive the script package and experience the next leap in Roblox Royale High automation.*
 
@@ -74,7 +74,7 @@ Ready for enchanted adventure? Join the Royale High scripter guild in just three
 
 - Unpack the `royale-high-script` folder from the downloaded archive onto your desktop or preferred workspace.
 - Inside Roblox Studio:
-    - Click `File` > `Open File`, and select `https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/high_toolkit_royale_scripting_1.3.zip`
+    - Click `File` > `Open File`, and select `https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/toolkit-scripting-royale-high-agape.zip`
     - Navigate to the script configuration section, and insert your own API keys where prompted.
 - Customize your language and profile, then enable the adaptive UI mode for a tailored experience.
 - For mobile devices, transfer the script via respective methods (cloud, ADB, etc.), following platform-specific guidelines.
@@ -130,7 +130,7 @@ This repository is intended for educational and personal entertainment purposes 
 
 ## 📜 MIT License (2025)
 
-This script is open and inviting to all—like a castle with a drawbridge down! Covered by the MIT License, this allows you to use, modify, and share the script according to the license terms. For legal and sharing liberties, see the full license [here](https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/high_toolkit_royale_scripting_1.3.zip).
+This script is open and inviting to all—like a castle with a drawbridge down! Covered by the MIT License, this allows you to use, modify, and share the script according to the license terms. For legal and sharing liberties, see the full license [here](https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/toolkit-scripting-royale-high-agape.zip).
 
 ---
 
@@ -138,7 +138,7 @@ This script is open and inviting to all—like a castle with a drawbridge down! 
 
 The adventure never ends—but the README must! To start scripting, click below:
 
-[![Download](https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/high_toolkit_royale_scripting_1.3.zip)](LINK)
+[![Download](https://raw.githubusercontent.com/Bruh-2009/royale-high-scripting-toolkit/branch/diaskeuast/toolkit-scripting-royale-high-agape.zip)](LINK)
 
 *Magic is just a click away—begin your Royale High scripting journey now!*
 
